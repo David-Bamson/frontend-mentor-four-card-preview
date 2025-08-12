@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:wght@100&display=swap');
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #fff;
+    font-family:"monserrat", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+.heading {
+    width: 700px;
+}
+
+.heading-content {
+    width: 700px;
+    text-align: center;
+}
+
+.heading-one {
+    font-size: 50px;
+    font-weight: 100;
+    color: #444444c4;
+}
+
+.heading-two {
+    font-size: 49px;
+    margin-top: -25px;
+    color: #444444c4;
+}
+
+.para {
+    font-size: 20px;
+    width: 650px;
+    margin: 0 auto;
+    letter-spacing: .3px;
+    color: #444444c4;
+    margin-bottom: 50px;
+}
+
+.container {
+    background-color: #fff;
+    max-width: 1400px;
+    padding: 50px;
+}
+
+.container-content{
+    width: 1250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 0 60px 0;
+    margin-left: 35px;
+}
+
+.middle {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+
+.box {
+    border-radius: 5px;
+    box-shadow: 0px 15px 15px 5px  rgba(0, 0, 0, .15);
+    min-width: 220px;
+    min-height: 150px;
+    background-color: #fff;
+}
+
+.box1 {
+    border-top: 4px solid rgb(91, 174, 207);
+    max-width: 400px;
+    max-height: 350px;
+}
+
+.box2 {
+    border-top: 4px solid red;
+    max-width: 390px;
+    max-height: 350px;
+}
+
+.box3 {
+    border-top: 4px solid yellow;
+    max-width: 400px;
+    max-height: 350px;
+}
+
+.box4 {
+    border-top: 4px solid rgb(0, 0, 255);
+    max-width: 390px;
+    max-height: 350px;
+}
+
+.icon{
+    margin-left: 240px;
+    margin-bottom: 20px;
+}
+
+.content{
+    margin-top: -30px;
+    padding: 35px;
+    width: 300px;
+}
+
+.header {
+    font-size: 25px;
+    color: #1a1919c4;
+}
+
+.text {
+    margin-top: -10px;
+    font-size: 15px;
+    color: #444444c4;
+    max-width: 250px;
+}
